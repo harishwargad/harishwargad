@@ -1,6 +1,6 @@
 <div align="center">
   <h1>👋 Hello, I am Harish Wargad!</h1>
-  <h3>AIML Student &bull; AI Engineering &bull; CyberSecurity Enthusiast</h3>
+  <h3>AIML Student &bull; AI Engineering &bull; Cyber Security Enthusiast</h3>
 </div>
 
 
@@ -20,7 +20,7 @@
 
 
 ### 📌 About Me
-- 🔭 **Currently Building:** AI Engineering systems and practical CyberSecurity tooling.
+- 🔭 **Currently Building:** AI Engineering systems and practical Cyber Security tooling.
 - 🎓 **Focus:** Exploring the intersection of Large Models, Data Science, and Defensive Security.
 - 🌱 **Learning Philosophy:** Optimizing for high-speed learning and deep technical fundamentals.
 - ⚡ **Fun Fact:** Fueled by daily running 🏃 and calisthenics 🤸🏻‍♂️.
@@ -37,7 +37,7 @@
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow" />
+  <!-- <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow" /> -->
   <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" alt="Scikit-Learn" />
   <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
