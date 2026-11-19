@@ -1,6 +1,6 @@
 <div align="center">
   <h1>👋 Hello, I am Harish Wargad!</h1>
-  <h3>AIML Student &bull; AI Engineering &bull; Cyber Security Enthusiast</h3>
+  <h3>AIML Student &bull; AI Engineering</h3>
 </div>
 
 
@@ -20,10 +20,10 @@
 
 
 ### 📌 About Me
-- 🔭 **Currently Building:** AI Engineering systems and practical Cyber Security tooling.
-- 🎓 **Focus:** Exploring the intersection of Large Models, Data Science, and Defensive Security.
+- 🔭 **Currently Building:** AI Engineering and Agentic AI Systems.
+- 🎓 **Focus:** Exploring the intersection of Large Language Models, Data Science, and Software Engineering in general.
 - 🌱 **Learning Philosophy:** Optimizing for high-speed learning and deep technical fundamentals.
-- ⚡ **Fun Fact:** Fueled by daily running 🏃 and calisthenics 🤸🏻‍♂️.
+- ⚡ **Fun Fact:** Fueled by daily running 🏃 and exercise 🤸🏻‍♂️.
 
 
 
