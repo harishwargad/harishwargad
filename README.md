@@ -61,8 +61,7 @@
 
 
 
-### 🤝 Connect With Me
-- 💬 Open to discussions on AI/ML research, security, and open-source projects.
+### 🤝 Connect With Me **;)**
 - 📫 Feel free to reach out via **:**
   <a href="https://linkedin.com/in/harish-wargad"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" style="vertical-align: middle; display: inline;" /></a> 
   <a href="https://x.com/HarishWargad"><img src="https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white" alt="X" style="vertical-align: middle; display: inline;" /></a>
