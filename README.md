@@ -11,8 +11,8 @@
 - 🔭 **Currently Building:**
   - **[Sanket](https://github.com/aashoday/sanket)** — continuous Indian Sign Language recognition and translation.
   - **[DPDP Shield](#)** — a reversible PII-masking proxy for LLMs focused on messy Hinglish.
-- 🎓 **Focus:** Exploring the intersection of Large Language Models, Data Science, and Software Engineering in general.
-- 🌱 **Learning Philosophy:** Optimizing for high-speed learning and deep technical fundamentals.
+- 🎓 **Focus:** AI/ML Engineering, MLOps, and Backend Systems (PyTorch, FastAPI, PostgreSQL, Docker).
+- 🌱 **Engineering Approach:** Prioritizing measurable evaluation, testable code, and deep technical fundamentals.
 - ⚡ **Fun Fact:** Fueled by daily running 🏃 and exercise 🤸🏻‍♂️.
 
 ---
