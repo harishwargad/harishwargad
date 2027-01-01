@@ -1,5 +1,6 @@
 <div align="center">
   <h1>👋 Hello, I am Harish Wargad!</h1>
+  <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="120" alt="Cat typing on laptop" />
   <!-- <h3>AIML Student &bull; AI Engineering</h3> -->
 </div>
 
